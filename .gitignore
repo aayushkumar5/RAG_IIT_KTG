@@ -1,0 +1,39 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+frontend/node_modules/
+frontend/dist/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Local documents and generated vector indexes
+backend/data/*.pdf
+backend/data/faiss_index/
+data/
+
+# Superseded prototype application
+streamlit_app/
+streamlit_app.py
+action_agent.py
+agent_controller.py
+intent_classifier.py
+rag_agent.py
+/requirements.txt
+
+# Local tools and operating-system files
+.idea/
+.vscode/
+.cache/
+*.log
+.DS_Store
+Thumbs.db
